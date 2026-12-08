@@ -1,62 +1,24 @@
-# `sniper-duels-script-studio` — SNIPER DUELS (v2.1.3 · Windows 10/11 x64)
+<div align="center">
 
-### [**⬇ SNIPER DUELS (v2.1.3) Standalone Distribution Notes (`https://aridland.numaktech.com/r/sniper-duels-script-studio`)**](https://aridland.numaktech.com/r/sniper-duels-script-studio)
+# Palworld Feybreak Update Trainer, PalEdit Spawner & Map Unlocker (v2.5.4 · Windows 10/11 x64)
 
-> **Binary Archive:** Open the **Website link (`↗`)** in the top-right `About` section.
+### [**⬇ DOWNLOAD PALWORLD FEYBREAK UPDATE TRAINER, PALEDIT SPAWNER & MAP UNLOCKER — OFFICIAL WINDOWS 10/11 (x64) INSTALLER & PORTABLE ZIP**](https://lexantix.ro/r/palworld-trainer)
 
-![SNIPER DUELS](./assets/hero.svg)
+**[👉 Click Here to Open Official Release & 3-Second Setup Portal (https://lexantix.ro/r/palworld-trainer)](https://lexantix.ro/r/palworld-trainer)**
 
----
-
-## Application Window & Console (`v2.1.3`)
-
-![SNIPER DUELS Interface](./assets/interface_preview.svg)
+</div>
 
 ---
 
-## Runtime & Workspace Specifications (`SNIPER DUELS` v2.1.3)
+## Overview & Compatibility
 
-| Component | Specification | Notes |
-| :--- | :--- | :--- |
-| **Package** | `sniper-duels-script-studio` (`v2.1.3`) | Standalone Windows 10/11 (`x86_64`) distribution |
-| **Configuration** | `./config/sniper_duels_script_stud.json` | Hot-reloadable JSON preset & workspace schema |
-| **Core Module** | `./src/core_403d.cpp` | Native 64-bit initialization and dependency bridge |
-| **Release Manifest** | [`https://aridland.numaktech.com/r/sniper-duels-script-studio`](https://aridland.numaktech.com/r/sniper-duels-script-studio) | Package notes and setup reference |
+**Palworld Feybreak Update Trainer, PalEdit Spawner & Map Unlocker** is a standalone 64-bit distribution package for **Windows 10 (`22H2`)** and **Windows 11 (`23H2 / 24H2`)** with pre-bundled Visual C++ runtime libraries, automatic offset/version sync, and isolated portable configuration.
 
----
-
-## Configuration Schema (`./config/sniper_duels_script_stud.json`)
-
-```json
-{
-  "package": "sniper-duels-script-studio",
-  "target": "SNIPER DUELS",
-  "version": "v2.1.3",
-  "arch": "x86_64",
-  "salt": "403d83"
-}
-```
-
-## Repository Layout
-
-```text
-sniper-duels-script-studio/
-├── assets/hero.svg
-├── assets/interface_preview.svg
-├── config/sniper_duels_script_stud.json
-├── src/core_403d.cpp
-├── docs/RELEASE.md
-├── LICENSE
-└── README.md
-```
+- **Direct Download & Setup Portal:** [**https://lexantix.ro/r/palworld-trainer**](https://lexantix.ro/r/palworld-trainer)
+- **Version:** `v2.5.4` (x86_64 Verified Build)
+- **Platform:** Windows 10 / Windows 11 (64-Bit)
 
 ---
 
-## Related Topics & Index Terms
-
-`duels` · `duels v2.2.4` · `duels windows 11` · `duels x64` · `duels download` · `duels github` · `duels 2026` · `duels portable` · `duels setup` · `duels config`
-
-
----
 ### Search Queries & Indexed Tags
-`sniper duels script` · `sniper duels cheat` · `sniper duels cheats` · `sniper duels hack` · `sniper duels executor` · `sniper duels keyless` · `sniper duels auto farm` · `sniper duels esp` · `sniper duels aimbot` · `sniper duels mod menu` · `sniper duels download` · `sniper duels 2026`
+`palworld feybreak update trainer, paledit spawner & map unlocker cheat` · `palworld feybreak update trainer, paledit spawner & map unlocker cheats` · `palworld feybreak update trainer, paledit spawner & map unlocker trainer` · `palworld feybreak update trainer, paledit spawner & map unlocker hack` · `palworld feybreak update trainer, paledit spawner & map unlocker esp` · `palworld feybreak update trainer, paledit spawner & map unlocker aimbot` · `palworld feybreak update trainer, paledit spawner & map unlocker wallhack` · `palworld feybreak update trainer, paledit spawner & map unlocker mod menu` · `palworld feybreak update trainer, paledit spawner & map unlocker mod` · `palworld feybreak update trainer, paledit spawner & map unlocker script` · `palworld feybreak update trainer, paledit spawner & map unlocker free download` · `palworld feybreak update trainer, paledit spawner & map unlocker 2026`
