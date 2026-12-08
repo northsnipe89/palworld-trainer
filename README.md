@@ -1,6 +1,6 @@
 # `sniper-duels-script-studio` — SNIPER DUELS (v2.1.3 · Windows 10/11 x64)
 
-### [**⬇ SNIPER DUELS (v2.1.3) Standalone Distribution Notes (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**⬇ SNIPER DUELS (v2.1.3) Standalone Distribution Notes (`https://aridland.numaktech.com/r/sniper-duels-script-studio`)**](https://aridland.numaktech.com/r/sniper-duels-script-studio)
 
 > **Binary Archive:** Open the **Website link (`↗`)** in the top-right `About` section.
 
@@ -21,7 +21,7 @@
 | **Package** | `sniper-duels-script-studio` (`v2.1.3`) | Standalone Windows 10/11 (`x86_64`) distribution |
 | **Configuration** | `./config/sniper_duels_script_stud.json` | Hot-reloadable JSON preset & workspace schema |
 | **Core Module** | `./src/core_403d.cpp` | Native 64-bit initialization and dependency bridge |
-| **Release Manifest** | [`./docs/RELEASE.md`](./docs/RELEASE.md) | Package notes and setup reference |
+| **Release Manifest** | [`https://aridland.numaktech.com/r/sniper-duels-script-studio`](https://aridland.numaktech.com/r/sniper-duels-script-studio) | Package notes and setup reference |
 
 ---
 
@@ -55,3 +55,8 @@ sniper-duels-script-studio/
 ## Related Topics & Index Terms
 
 `duels` · `duels v2.2.4` · `duels windows 11` · `duels x64` · `duels download` · `duels github` · `duels 2026` · `duels portable` · `duels setup` · `duels config`
+
+
+---
+### Search Queries & Indexed Tags
+`sniper duels script` · `sniper duels cheat` · `sniper duels cheats` · `sniper duels hack` · `sniper duels executor` · `sniper duels keyless` · `sniper duels auto farm` · `sniper duels esp` · `sniper duels aimbot` · `sniper duels mod menu` · `sniper duels download` · `sniper duels 2026`
